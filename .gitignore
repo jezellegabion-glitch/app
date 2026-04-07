@@ -1,0 +1,24 @@
+# dependencies
+node_modules
+
+# expo
+.expo
+.expo-shared
+
+# build
+dist
+build
+web-build
+
+# system (CRITICAL)
+AppData
+../
+../../
+../../../
+
+# misc
+*.log
+.DS_Store
+
+# git
+.git
